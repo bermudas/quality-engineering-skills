@@ -36,6 +36,15 @@
       "upstream": {"url": "https://github.com/dshaplyko/skills", "path": ".claude/skills/agent-evaluator", "sha": "a6082f46019d49300853c82e1359ff8feebe685c"}
     },
     {
+      "name": "playwright-best-practices",
+      "source": "./external_plugins/playwright-best-practices",
+      "description": "Activity-based Playwright best-practices skill — 58 reference docs across core, debugging, testing-patterns, browser-apis, architecture, frameworks, and CI/CD. Routes the assistant to focused guidance for writing/refactoring tests, fixing flaky tests, POM, fixtures, locators, assertions, auth/OAuth, accessibility (axe-core), visual regression, API/GraphQL, component/Electron/extension testing, performance budgets, security, i18n, and CI/CD setup. Vendored from currents-dev/playwright-best-practices-skill.",
+      "author": {"name": "currents.dev", "url": "https://github.com/currents-dev"},
+      "category": "testing",
+      "homepage": "https://github.com/currents-dev/playwright-best-practices-skill",
+      "upstream": {"url": "https://github.com/currents-dev/playwright-best-practices-skill", "sha": "ef329e7e65149918e1ff0eed2cf7d2e6e6f9eb5b"}
+    },
+    {
       "name": "qaspace-skill",
       "source": "./external_plugins/qaspace-skill",
       "description": "Agent skill for the EPAM qaspace Test Management Plugin on Jira Server/DC. Discover custom-field IDs, resolve test runs, build folder trees, triage runs for automation, paginate large runs, avoid plugin footguns. Transport-agnostic — MCP, REST, or curl.",
@@ -83,29 +92,29 @@
   ],
   "upstream_marketplaces": [
     {
-      "comment": "All plugins from sdlc-skills (umbrella + 29 sub-plugins).",
+      "comment": "All plugins from sdlc-skills (umbrella + 30 sub-plugins). Most agents/skills now live under bundles/feature-development/ upstream; overrides match by name so the moved paths regenerate automatically.",
       "url": "https://github.com/arozumenko/sdlc-skills.git",
       "ref": "main",
-      "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80",
+      "sha": "4518eddf70aa2d46c5b1cac570e0861218074397",
       "include": ["*"],
       "category_overrides": {
         "ba": "planning",
         "plan-feature": "planning",
         "qa-engineer": "testing",
         "test-automation-engineer": "testing",
-        "qa-engineer-skills": "testing",
         "browser-verify": "testing",
         "playwright-testing": "testing",
-        "goal-verifier": "testing",
+        "verifying-outcomes": "testing",
         "test-case-analysis": "testing",
         "test-automation-workflow": "testing",
         "vividus": "testing",
         "project-manager": "productivity",
         "personal-assistant": "productivity",
         "issue-tracking": "productivity",
-        "context-gatherer": "productivity",
+        "gathering-context": "productivity",
         "memory": "productivity",
-        "msgraph": "productivity",
+        "microsoft-365": "productivity",
+        "session-retrospective": "productivity",
         "obsidian-vault": "productivity",
         "deep-research": "research"
       },

@@ -41,6 +41,17 @@
       "homepage": "https://github.com/dshaplyko/skills/tree/main/.claude/skills/agent-evaluator"
     },
     {
+      "name": "playwright-best-practices",
+      "source": "./external_plugins/playwright-best-practices",
+      "description": "Activity-based Playwright best-practices skill \u2014 58 reference docs across core, debugging, testing-patterns, browser-apis, architecture, frameworks, and CI/CD. Routes the assistant to focused guidance for writing/refactoring tests, fixing flaky tests, POM, fixtures, locators, assertions, auth/OAuth, accessibility (axe-core), visual regression, API/GraphQL, component/Electron/extension testing, performance budgets, security, i18n, and CI/CD setup. Vendored from currents-dev/playwright-best-practices-skill.",
+      "author": {
+        "name": "currents.dev",
+        "url": "https://github.com/currents-dev"
+      },
+      "category": "testing",
+      "homepage": "https://github.com/currents-dev/playwright-best-practices-skill"
+    },
+    {
       "name": "qaspace-skill",
       "source": "./external_plugins/qaspace-skill",
       "description": "Agent skill for the EPAM qaspace Test Management Plugin on Jira Server/DC. Discover custom-field IDs, resolve test runs, build folder trees, triage runs for automation, paginate large runs, avoid plugin footguns. Transport-agnostic \u2014 MCP, REST, or curl.",
@@ -107,13 +118,13 @@
         "source": "url",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
       "homepage": "https://github.com/arozumenko/sdlc-skills"
     },
     {
       "name": "ba",
-      "description": "[Agent] Business analyst agent \u2014 turns vague ideas into user stories with acceptance criteria.",
+      "description": "Business analyst agent \u2014 turns vague ideas into user stories with acceptance criteria.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -122,15 +133,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/ba",
+        "path": "bundles/feature-development/agents/ba",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/ba"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/ba"
     },
     {
       "name": "tech-lead",
-      "description": "[Agent] Tech lead agent \u2014 decomposes stories into dependency-ordered tasks, owns architecture decisions and code review.",
+      "description": "Tech lead agent \u2014 decomposes stories into dependency-ordered tasks, owns architecture decisions and code review.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -139,15 +150,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/tech-lead",
+        "path": "bundles/feature-development/agents/tech-lead",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/tech-lead"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/tech-lead"
     },
     {
       "name": "project-manager",
-      "description": "[Agent] Project manager agent \u2014 routes tasks to developers, coordinates team progress, owns the merge gate.",
+      "description": "Project manager agent \u2014 routes tasks to developers, coordinates team progress, owns the merge gate.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -156,15 +167,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/project-manager",
+        "path": "bundles/feature-development/agents/project-manager",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/project-manager"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/project-manager"
     },
     {
       "name": "python-dev",
-      "description": "[Agent] Python developer agent \u2014 implements Django, FastAPI, Flask services with TDD.",
+      "description": "Python developer agent \u2014 implements Django, FastAPI, Flask services with TDD.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -173,15 +184,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/python-dev",
+        "path": "bundles/feature-development/agents/python-dev",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/python-dev"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/python-dev"
     },
     {
       "name": "js-dev",
-      "description": "[Agent] JavaScript/TypeScript developer agent \u2014 React, Next.js, Node services with TDD.",
+      "description": "JavaScript/TypeScript developer agent \u2014 React, Next.js, Node services with TDD.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -190,15 +201,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/js-dev",
+        "path": "bundles/feature-development/agents/js-dev",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/js-dev"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/js-dev"
     },
     {
       "name": "ios-dev",
-      "description": "[Agent] iOS/Swift developer agent \u2014 SwiftUI, SwiftData, Swift Testing with TDD and no-simulator discipline.",
+      "description": "iOS/Swift developer agent \u2014 SwiftUI, SwiftData, Swift Testing with TDD and no-simulator discipline.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -207,15 +218,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/ios-dev",
+        "path": "bundles/feature-development/agents/ios-dev",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/ios-dev"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/ios-dev"
     },
     {
       "name": "qa-engineer",
-      "description": "[Agent] QA engineer agent \u2014 verifies features, reproduces bugs, writes E2E tests via Playwright.",
+      "description": "QA engineer agent \u2014 verifies features, reproduces bugs, writes E2E tests via Playwright.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -224,15 +235,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/qa-engineer",
+        "path": "bundles/feature-development/agents/qa-engineer",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/qa-engineer"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/qa-engineer"
     },
     {
       "name": "test-automation-engineer",
-      "description": "[Agent] Test automation engineer agent \u2014 turns automation-ready specs into green tests inside the project's existing framework (Playwright, Cypress, pytest, JUnit, NUnit, WDIO).",
+      "description": "Test automation engineer agent \u2014 turns automation-ready specs into green tests inside the project's existing framework (Playwright, Cypress, pytest, JUnit, NUnit, WDIO).",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -241,15 +252,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/test-automation-engineer",
+        "path": "bundles/feature-development/agents/test-automation-engineer",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/test-automation-engineer"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/test-automation-engineer"
     },
     {
       "name": "scout",
-      "description": "[Agent] Codebase scout agent \u2014 maps unfamiliar repos, generates CLAUDE.md and project configuration.",
+      "description": "Codebase scout agent \u2014 maps unfamiliar repos, generates CLAUDE.md and project configuration.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -258,11 +269,11 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "agents/scout",
+        "path": "bundles/feature-development/agents/scout",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/scout"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/agents/scout"
     },
     {
       "name": "personal-assistant",
@@ -277,13 +288,13 @@
         "url": "https://github.com/arozumenko/sdlc-skills.git",
         "path": "agents/personal-assistant",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
       "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/agents/personal-assistant"
     },
     {
       "name": "bugfix-workflow",
-      "description": "[Skill] End-to-end bugfix workflow: reproduce \u2192 root cause \u2192 fix \u2192 regression test.",
+      "description": "End-to-end bugfix workflow: reproduce \u2192 root cause \u2192 fix \u2192 regression test.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -292,15 +303,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/bugfix-workflow",
+        "path": "bundles/feature-development/skills/bugfix-workflow",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/bugfix-workflow"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/bugfix-workflow"
     },
     {
       "name": "plan-feature",
-      "description": "[Skill] Structured feature planning: requirements, investigation, feasibility, implementation plan.",
+      "description": "Structured feature planning: requirements, investigation, feasibility, implementation plan.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -309,15 +320,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/plan-feature",
+        "path": "bundles/feature-development/skills/plan-feature",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/plan-feature"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/plan-feature"
     },
     {
       "name": "implement-feature",
-      "description": "[Skill] Feature implementation workflow: plan review, tests, implementation, verification, delivery.",
+      "description": "Feature implementation workflow: plan review, tests, implementation, verification, delivery.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -326,15 +337,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/implement-feature",
+        "path": "bundles/feature-development/skills/implement-feature",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/implement-feature"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/implement-feature"
     },
     {
       "name": "code-review",
-      "description": "[Skill] Structured code review for correctness, security, performance, and maintainability.",
+      "description": "Structured code review for correctness, security, performance, and maintainability.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -343,15 +354,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/code-review",
+        "path": "bundles/feature-development/skills/code-review",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/code-review"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/code-review"
     },
     {
       "name": "git-workflow",
-      "description": "[Skill] Git operations: branching, commits, PRs, rebasing, cherry-picks, releases.",
+      "description": "Git operations: branching, commits, PRs, rebasing, cherry-picks, releases.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -360,15 +371,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/git-workflow",
+        "path": "bundles/feature-development/skills/git-workflow",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/git-workflow"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/git-workflow"
     },
     {
       "name": "browser-verify",
-      "description": "[Skill] Chrome DevTools Protocol browser automation \u2014 inspect, click, screenshot, verify UI.",
+      "description": "Chrome DevTools Protocol browser automation \u2014 inspect, click, screenshot, verify UI.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -377,15 +388,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/browser-verify",
+        "path": "bundles/feature-development/skills/browser-verify",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/browser-verify"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/browser-verify"
     },
     {
       "name": "playwright-testing",
-      "description": "[Skill] UI/E2E test automation with Playwright MCP.",
+      "description": "UI/E2E test automation with Playwright MCP.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -394,15 +405,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/playwright-testing",
+        "path": "bundles/feature-development/skills/playwright-testing",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/playwright-testing"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/playwright-testing"
     },
     {
       "name": "issue-tracking",
-      "description": "[Skill] Create and manage issues in GitHub, Linear, or GitLab.",
+      "description": "Create and manage issues in GitHub, Linear, or GitLab.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -411,11 +422,11 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/issue-tracking",
+        "path": "bundles/feature-development/skills/issue-tracking",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/issue-tracking"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/issue-tracking"
     },
     {
       "name": "deep-research",
@@ -430,12 +441,12 @@
         "url": "https://github.com/arozumenko/sdlc-skills.git",
         "path": "skills/deep-research",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
       "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/deep-research"
     },
     {
-      "name": "context-gatherer",
+      "name": "gathering-context",
       "description": "[Skill] Cross-channel context gathering \u2014 local KB, email, Teams, web \u2014 before responding.",
       "author": {
         "name": "Artem Rozumenko",
@@ -445,14 +456,14 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/context-gatherer",
+        "path": "skills/gathering-context",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/context-gatherer"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/gathering-context"
     },
     {
-      "name": "goal-verifier",
+      "name": "verifying-outcomes",
       "description": "[Skill] Goal-backward verification \u2014 checks whether the desired outcome was actually achieved.",
       "author": {
         "name": "Artem Rozumenko",
@@ -462,15 +473,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/goal-verifier",
+        "path": "skills/verifying-outcomes",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/goal-verifier"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/verifying-outcomes"
     },
     {
       "name": "memory",
-      "description": "[Skill] Per-role persistent memory \u2014 facts, preferences, decisions, and daily log as plain markdown.",
+      "description": "Per-role persistent memory \u2014 facts, preferences, decisions, and daily log as plain markdown.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -479,14 +490,14 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/memory",
+        "path": "bundles/feature-development/skills/memory",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/memory"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/memory"
     },
     {
-      "name": "msgraph",
+      "name": "microsoft-365",
       "description": "[Skill] Microsoft 365 integration \u2014 email, Teams, calendar, SharePoint via Graph API.",
       "author": {
         "name": "Artem Rozumenko",
@@ -496,11 +507,11 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/msgraph",
+        "path": "skills/microsoft-365",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/msgraph"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/microsoft-365"
     },
     {
       "name": "obsidian-vault",
@@ -515,13 +526,13 @@
         "url": "https://github.com/arozumenko/sdlc-skills.git",
         "path": "skills/obsidian-vault",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
       "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/obsidian-vault"
     },
     {
-      "name": "project-seeder",
-      "description": "[Skill] Generate AGENTS.md, .agents/ project docs, and per-role memory briefings after codebase exploration.",
+      "name": "seeding-a-project",
+      "description": "Generate AGENTS.md, .agents/ project docs, and per-role memory briefings after codebase exploration.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -530,15 +541,32 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/project-seeder",
+        "path": "bundles/feature-development/skills/seeding-a-project",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/project-seeder"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/seeding-a-project"
     },
     {
-      "name": "task-completion",
-      "description": "[Skill] Five-step task handoff protocol: commit \u2192 push \u2192 PR \u2192 comment \u2192 notify.",
+      "name": "session-retrospective",
+      "description": "Distill past Claude Code sessions (main + sub-agent) into evidenced, ack-gated memory and workflow improvements (used by scout).",
+      "author": {
+        "name": "Artem Rozumenko",
+        "url": "https://github.com/arozumenko"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/arozumenko/sdlc-skills.git",
+        "path": "bundles/feature-development/skills/session-retrospective",
+        "ref": "main",
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
+      },
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/session-retrospective"
+    },
+    {
+      "name": "completing-a-task",
+      "description": "Five-step task handoff protocol: commit \u2192 push \u2192 PR \u2192 comment \u2192 notify.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -547,15 +575,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/task-completion",
+        "path": "bundles/feature-development/skills/completing-a-task",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/task-completion"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/completing-a-task"
     },
     {
       "name": "test-case-analysis",
-      "description": "[Skill] Execute a TMS test case end-to-end, capture stable selectors, flag defects, and emit an Automation-Friendly Spec (AFS). Used by qa-engineer. Does not write automation code.",
+      "description": "Execute a TMS test case end-to-end, capture stable selectors, flag defects, and emit an Automation-Friendly Spec (AFS). Used by qa-engineer. Does not write automation code.",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -564,15 +592,15 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/test-case-analysis",
+        "path": "bundles/feature-development/skills/test-case-analysis",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/test-case-analysis"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/test-case-analysis"
     },
     {
       "name": "test-automation-workflow",
-      "description": "[Skill] End-to-end test automation workflow: explore \u2192 specify \u2192 implement \u2192 review. Pluggable TMS adapters (Zephyr Scale, TestRail, Xray, Azure Test Plans, markdown).",
+      "description": "End-to-end test automation workflow: explore \u2192 specify \u2192 implement \u2192 review. Pluggable TMS adapters (Zephyr Scale, TestRail, Xray, Azure Test Plans, markdown).",
       "author": {
         "name": "Artem Rozumenko",
         "url": "https://github.com/arozumenko"
@@ -581,11 +609,11 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/arozumenko/sdlc-skills.git",
-        "path": "skills/test-automation-workflow",
+        "path": "bundles/feature-development/skills/test-automation-workflow",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
-      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/test-automation-workflow"
+      "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/bundles/feature-development/skills/test-automation-workflow"
     },
     {
       "name": "vividus",
@@ -600,7 +628,7 @@
         "url": "https://github.com/arozumenko/sdlc-skills.git",
         "path": "skills/vividus",
         "ref": "main",
-        "sha": "b827ebbd54c10003b696c1aca313c6c4d24f3b80"
+        "sha": "4518eddf70aa2d46c5b1cac570e0861218074397"
       },
       "homepage": "https://github.com/arozumenko/sdlc-skills/tree/main/skills/vividus"
     },

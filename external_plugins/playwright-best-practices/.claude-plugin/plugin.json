@@ -1,0 +1,9 @@
+{
+  "name": "playwright-best-practices",
+  "description": "Activity-based Playwright best-practices skill — 58 reference docs across core, debugging, testing-patterns, browser-apis, architecture, frameworks, and CI/CD. Directs the assistant to focused guidance for writing and refactoring tests, fixing flaky tests, Page Object Model, fixtures, locators, assertions/auto-waiting, auth/OAuth, accessibility (axe-core), visual regression, API/GraphQL, component/Electron/extension testing, performance budgets (Web Vitals/Lighthouse), security testing, i18n, and CI/CD setup. Triggers on TypeScript Playwright work without needing to mention the skill by name.",
+  "author": {
+    "name": "currents.dev",
+    "url": "https://github.com/currents-dev"
+  },
+  "homepage": "https://github.com/currents-dev/playwright-best-practices-skill"
+}
