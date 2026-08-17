@@ -1,0 +1,7 @@
+{
+  "agent-qa": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "agent-qa@latest", "mcp"]
+  }
+}

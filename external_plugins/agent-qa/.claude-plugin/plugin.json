@@ -1,0 +1,9 @@
+{
+  "name": "agent-qa",
+  "description": "Run Agent QA's stdio MCP server in Claude Code for AI-agent QA plans spanning API, CLI, browser, and mobile surfaces, with video and network evidence.",
+  "author": {
+    "name": "Vostride",
+    "url": "https://github.com/vostride"
+  },
+  "homepage": "https://github.com/vostride/agent-qa"
+}
