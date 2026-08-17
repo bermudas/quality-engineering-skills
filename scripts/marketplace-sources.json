@@ -36,6 +36,15 @@
       "upstream": {"url": "https://github.com/dshaplyko/skills", "path": ".claude/skills/agent-evaluator", "sha": "a6082f46019d49300853c82e1359ff8feebe685c"}
     },
     {
+      "name": "agent-qa",
+      "source": "./external_plugins/agent-qa",
+      "description": "Run Agent QA's stdio MCP server in Claude Code for AI-agent QA plans spanning API, CLI, browser, and mobile surfaces, with video and network evidence.",
+      "author": {"name": "Vostride", "url": "https://github.com/vostride"},
+      "category": "testing",
+      "homepage": "https://github.com/vostride/agent-qa",
+      "upstream": {"url": "https://github.com/vostride/agent-qa", "sha": "22636e183bb4ee4528bf90db676837369a498e8f"}
+    },
+    {
       "name": "qaspace-skill",
       "source": "./external_plugins/qaspace-skill",
       "description": "Agent skill for the EPAM qaspace Test Management Plugin on Jira Server/DC. Discover custom-field IDs, resolve test runs, build folder trees, triage runs for automation, paginate large runs, avoid plugin footguns. Transport-agnostic — MCP, REST, or curl.",
